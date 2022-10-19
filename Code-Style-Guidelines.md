@@ -1,6 +1,6 @@
 # Table of Contents
 
-[ **Style Guidelines** ](#styleGuide)
+- [ **Style Guidelines** ](#styleGuide)
 	- a. [ Variables ](#2a)
 	- b. [ Commenting ](#2b)
 	- c. [ Code Syntax ](#2c)
