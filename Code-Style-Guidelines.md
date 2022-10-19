@@ -1,16 +1,13 @@
 # Table of Contents
 
-- [ **Style Guidelines** ](#styleGuide)
-	- a. [ Variables ](#2a)
-	- b. [ Commenting ](#2b)
-	- c. [ Code Syntax ](#2c)
-	- d. [ Variable/Member Management ](#2d)
-	- e. [ Variable Operators & Conversions ](#2e)
-	- f. [ High Level Maintenence ](#2f)
+- a. [ Variables ](#2a)
+- b. [ Commenting ](#2b)
+- c. [ Code Syntax ](#2c)
+- d. [ Variable/Member Management ](#2d)
+- e. [ Variable Operators & Conversions ](#2e)
+- f. [ High Level Maintenence ](#2f)
 
 
-<a name="styleGuide"></a>
-# Style Guidelines
 Style guidelines are meant to keep the code readable and cosistent for all members in the project. These guideliness are based off https://github.com/cpp-best-practices/cppbestpractices/blob/master/03-Style.md
 
 <a name="2a"></a>
