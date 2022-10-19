@@ -14,7 +14,7 @@
 - Available threads are all made at runtime, so don't worry about them.
 - If you need to pass in multiple parameters, they can be condensed into a pair or tuple.  Just make sure to cast the overall object to `void*` as is the expected input type for thread job parameters.
 	 
-## Considerations for threading
+### Considerations for threading
 
 - The threads assume that they are working in a *thread-safe environment*, **it is up to you to provide that.**
 	   
