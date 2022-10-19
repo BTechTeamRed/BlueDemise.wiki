@@ -1,6 +1,4 @@
 <a name="threads"></a>
-## Threadpool Usage
-
 <a name="3a"></a>
 ### Threading
 -----
