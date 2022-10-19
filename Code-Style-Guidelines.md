@@ -1,6 +1,6 @@
 # Table of Contents
 
-1. [ **Style Guidelines** ](#styleGuide)
+[ **Style Guidelines** ](#styleGuide)
 	- a. [ Variables ](#2a)
 	- b. [ Commenting ](#2b)
 	- c. [ Code Syntax ](#2c)
@@ -10,7 +10,7 @@
 
 
 <a name="styleGuide"></a>
-# 1. Style Guidelines
+# Style Guidelines
 Style guidelines are meant to keep the code readable and cosistent for all members in the project. These guideliness are based off https://github.com/cpp-best-practices/cppbestpractices/blob/master/03-Style.md
 
 <a name="2a"></a>
