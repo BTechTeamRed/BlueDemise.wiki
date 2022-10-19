@@ -1,7 +1,6 @@
 <a name="threads"></a>
 <a name="3a"></a>
 ## Threading
------
 
 ### Adding jobs for threads
 
@@ -26,8 +25,7 @@
 - Not everything is critical, critical should be reserved for *time sensitive tasks*.
 
 <a name="3b"></a>
-### Systems Overview 
------
+## Systems Overview 
 
 - **ThreadPool** is a singleton that holds the references to the worker threads.
 
@@ -44,7 +42,6 @@
 
 <a name="3c"></a>
 ## Future Considerations
------
 
 - [ ] Using conditional variables to awake threads when a job is place on the queue instead of the current sleeping/checking cycle
 
