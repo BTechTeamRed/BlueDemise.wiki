@@ -28,6 +28,12 @@ Style guidelines are meant to keep the code readable and cosistent for all membe
 
 Name private data with a `m_` prefix to distinguish it from public data. `m_` stands for "member" data.
 
+### Distinguish Static Object Data
+-----
+
+Name static data with a `s_` prefix to distinguish it from other object data. `s_` stands for "static" data.
+
+
 ### Don't Distinguish parameter variables
 -----
 
