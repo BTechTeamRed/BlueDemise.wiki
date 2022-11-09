@@ -23,6 +23,26 @@ Style guidelines are meant to keep the code readable and cosistent for all membe
  * Template parameter names use camel case: `InputIterator`.
  * All other names use snake case: `unordered_map`.
 	 
+### Avoid Magic Variables
+-----
+Magic Variables are values that have not been assigned a name but merely exist as a standalone value. They cause confusion for other developers when they aren't sure what the value means. Where possible, provide the value a name.
+
+Example: 
+Don't do this
+```
+if(currentSpriteIndex > 8)
+{
+//Do things
+}
+```
+Do this instead
+```
+if(currentSpriteIndex > maxSpritesOnSheet)
+{
+//Do things
+}
+```
+	
 ### Distinguish Private Object Data
 -----
 
